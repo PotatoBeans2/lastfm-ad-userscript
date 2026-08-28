@@ -5,6 +5,7 @@
 // @description  Removes the sticky footer ad on Last.fm
 // @match        https://www.last.fm/*
 // @grant        none
+// @license MIT
 // ==/UserScript==
 
 (function () {
